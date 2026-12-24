@@ -1,0 +1,114 @@
+﻿<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FitManager MVC — Preview Responsivo (Entrega 1)</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo principal</a>
+
+  <header class="topbar">
+    <div class="brand">
+      <strong>FitManager</strong>
+      <span class="badge" aria-label="Perfil de acesso atual">admin</span>
+    </div>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menu de navegação">
+      ☰ Menu
+    </button>
+    <nav id="menu-principal" class="nav" aria-label="Navegação principal">
+      <a href="#dashboard">Dashboard</a>
+      <a href="#alunos" aria-current="page">Alunos</a>
+      <a href="#cadastro">Cadastrar</a>
+      <a href="#login">Sair</a>
+    </nav>
+  </header>
+
+  <main id="conteudo" class="container">
+    <div id="feedback" class="alert" role="status" aria-live="polite" hidden></div>
+
+    <section id="dashboard" class="cards" aria-label="Resumo da academia">
+      <article class="card">
+        <h2>Alunos ativos</h2>
+        <p class="metric">128</p>
+      </article>
+      <article class="card">
+        <h2>Novos no mês</h2>
+        <p class="metric">14</p>
+      </article>
+      <article class="card">
+        <h2>Perfil atual</h2>
+        <p class="metric-sm">Administrador</p>
+      </article>
+    </section>
+
+    <section id="alunos" class="panel" aria-labelledby="titulo-alunos">
+      <div class="panel-head">
+        <h1 id="titulo-alunos">Alunos cadastrados</h1>
+        <label class="sr-only" for="busca-aluno">Buscar aluno</label>
+        <input id="busca-aluno" type="search" placeholder="Buscar por nome..." autocomplete="off">
+      </div>
+
+      <div class="table-wrap" role="region" aria-label="Tabela de alunos" tabindex="0">
+        <table>
+          <thead>
+            <tr>
+              <th>Nome</th>
+              <th>Plano</th>
+              <th>Status</th>
+              <th>Ações</th>
+            </tr>
+          </thead>
+          <tbody id="lista-alunos">
+            <tr data-nome="Ana Souza">
+              <td data-label="Nome">Ana Souza</td>
+              <td data-label="Plano">Mensal</td>
+              <td data-label="Status"><span class="pill pill-ok">Ativo</span></td>
+              <td data-label="Ações" class="actions">
+                <button type="button" class="btn-sec" data-editar="Ana Souza">Editar</button>
+                <button type="button" class="btn-danger" data-excluir="Ana Souza">Excluir</button>
+              </td>
+            </tr>
+            <tr data-nome="Carlos Lima">
+              <td data-label="Nome">Carlos Lima</td>
+              <td data-label="Plano">Trimestral</td>
+              <td data-label="Status"><span class="pill pill-ok">Ativo</span></td>
+              <td data-label="Ações" class="actions">
+                <button type="button" class="btn-sec" data-editar="Carlos Lima">Editar</button>
+                <button type="button" class="btn-danger" data-excluir="Carlos Lima">Excluir</button>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="cadastro" class="panel" aria-labelledby="titulo-cadastro">
+      <h2 id="titulo-cadastro">Cadastrar / Editar Aluno</h2>
+      <form id="form-aluno" novalidate>
+        <div class="field">
+          <label for="nome">Nome completo</label>
+          <input id="nome" name="nome" type="text" required minlength="3" aria-describedby="erro-nome">
+          <small id="erro-nome" class="error-msg" aria-live="polite"></small>
+        </div>
+        <div class="field">
+          <label for="plano">Plano</label>
+          <select id="plano" name="plano" required>
+            <option value="">Selecione...</option>
+            <option value="Mensal">Mensal</option>
+            <option value="Trimestral">Trimestral</option>
+            <option value="Anual">Anual</option>
+          </select>
+        </div>
+        <div class="form-actions">
+          <button type="submit" class="btn-primary">Salvar aluno</button>
+          <button type="reset" class="btn-sec">Limpar</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
