@@ -28,3 +28,9 @@ Como rodar na sua máquina:
 Para testar o projeto localmente, basta clonar o repositório com o comando:
 
 git clone [https://github.com/alissonaraujodt/fitmanager-mvc.git](https://github.com/alissonaraujodt/fitmanager-mvc.git)
+## Entrega 1 — Planejamento e Interface Responsiva
+- Backlog: [docs/backlog.md](docs/backlog.md)
+- Avaliação heurística: [docs/avaliacao-heuristica.md](docs/avaliacao-heuristica.md)
+- Acessibilidade: [docs/acessibilidade.md](docs/acessibilidade.md)
+- Protótipo Figma: *(adicionar link após concluir)*
+- Quadro GitHub Projects: *(adicionar link após criar/vincular)*
